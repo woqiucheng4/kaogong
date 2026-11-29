@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "法制工作四级主办（一）",
-    "recruitCount": 2,
-    "location": "山东省青岛市",
-    "currentApplicants": 2,
-    "date": "2026-11-28"
-  },
-  {
-    "department": "",
-    "jobTitle": "综合管理处一级主任科员及以下",
+    "jobTitle": "德州河务局一级主任科员及以下（二）",
     "recruitCount": 1,
-    "location": "黑龙江省哈尔滨市",
-    "currentApplicants": 1,
-    "date": "2026-11-28"
+    "location": "山东省德州市",
+    "currentApplicants": 2,
+    "date": "2026-11-29"
   },
   {
     "department": "",
-    "jobTitle": "西昌铁路公安处基层所队民警",
+    "jobTitle": "监察执法处一级主任科员及以下",
     "recruitCount": 2,
-    "location": "四川省凉山彝族自治州",
-    "currentApplicants": 1,
-    "date": "2026-11-28"
+    "location": "辽宁省",
+    "currentApplicants": 2,
+    "date": "2026-11-29"
   },
   {
     "department": "",
     "jobTitle": "一级主任科员及以下",
-    "recruitCount": 2,
-    "location": "广东省广州市",
-    "currentApplicants": 1,
-    "date": "2026-11-28"
+    "recruitCount": 1,
+    "location": "山东省青岛市",
+    "currentApplicants": 0,
+    "date": "2026-11-29"
   },
   {
     "department": "",
-    "jobTitle": "西昌铁路公安处基层所队民警",
-    "recruitCount": 3,
-    "location": "四川省",
+    "jobTitle": "呼和浩特调查队业务科室四级主任科员（2）",
+    "recruitCount": 1,
+    "location": "内蒙古自治区呼和浩特市",
     "currentApplicants": 0,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+  },
+  {
+    "department": "",
+    "jobTitle": "辛集调查队一级科员",
+    "recruitCount": 1,
+    "location": "河北省石家庄市辛集市",
+    "currentApplicants": 0,
+    "date": "2026-11-29"
   }
 ]
