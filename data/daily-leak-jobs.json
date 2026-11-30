@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "德州河务局一级主任科员及以下（二）",
+    "jobTitle": "办公室（人事教育科）一级主任科员及以下",
     "recruitCount": 1,
-    "location": "山东省德州市",
+    "location": "新疆维吾尔自治区塔城地区塔城市",
     "currentApplicants": 2,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   {
     "department": "",
-    "jobTitle": "监察执法处一级主任科员及以下",
+    "jobTitle": "植物检疫四级主办及以下（一）",
+    "recruitCount": 1,
+    "location": "山东省烟台市",
+    "currentApplicants": 2,
+    "date": "2026-11-30"
+  },
+  {
+    "department": "",
+    "jobTitle": "科技与信息化管理处一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "湖北省武汉市",
+    "currentApplicants": 0,
+    "date": "2026-11-30"
+  },
+  {
+    "department": "",
+    "jobTitle": "法制管理四级主办及以下（四）",
     "recruitCount": 2,
-    "location": "辽宁省",
-    "currentApplicants": 2,
-    "date": "2026-11-29"
+    "location": "广东省珠海市",
+    "currentApplicants": 1,
+    "date": "2026-11-30"
   },
   {
     "department": "",
-    "jobTitle": "一级主任科员及以下",
+    "jobTitle": "昆明机场海关缉私分局一级警长及以下",
     "recruitCount": 1,
-    "location": "山东省青岛市",
-    "currentApplicants": 0,
-    "date": "2026-11-29"
-  },
-  {
-    "department": "",
-    "jobTitle": "呼和浩特调查队业务科室四级主任科员（2）",
-    "recruitCount": 1,
-    "location": "内蒙古自治区呼和浩特市",
-    "currentApplicants": 0,
-    "date": "2026-11-29"
-  },
-  {
-    "department": "",
-    "jobTitle": "辛集调查队一级科员",
-    "recruitCount": 1,
-    "location": "河北省石家庄市辛集市",
-    "currentApplicants": 0,
-    "date": "2026-11-29"
+    "location": "云南省昆明市",
+    "currentApplicants": 1,
+    "date": "2026-11-30"
   }
 ]
