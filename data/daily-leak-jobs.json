@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "办公室（人事教育科）一级主任科员及以下",
+    "jobTitle": "科技管理（统计分析应用类）一级行政执法员",
     "recruitCount": 1,
-    "location": "新疆维吾尔自治区塔城地区塔城市",
-    "currentApplicants": 2,
-    "date": "2026-11-30"
+    "location": "四川省成都市",
+    "currentApplicants": 1,
+    "date": "2026-12-01"
   },
   {
     "department": "",
-    "jobTitle": "植物检疫四级主办及以下（一）",
+    "jobTitle": "陕西调查总队综合处室二级主任科员及以下（4）",
+    "recruitCount": 1,
+    "location": "陕西省西安市",
+    "currentApplicants": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "department": "",
+    "jobTitle": "成都铁路公安处基层所队民警",
+    "recruitCount": 6,
+    "location": "四川省",
+    "currentApplicants": 2,
+    "date": "2026-12-01"
+  },
+  {
+    "department": "",
+    "jobTitle": "动物检疫四级主办及以下（一）",
     "recruitCount": 1,
     "location": "山东省烟台市",
+    "currentApplicants": 1,
+    "date": "2026-12-01"
+  },
+  {
+    "department": "",
+    "jobTitle": "乌鲁木齐铁路公安处基层所队民警",
+    "recruitCount": 3,
+    "location": "新疆维吾尔自治区石河子市",
     "currentApplicants": 2,
-    "date": "2026-11-30"
-  },
-  {
-    "department": "",
-    "jobTitle": "科技与信息化管理处一级主任科员及以下",
-    "recruitCount": 1,
-    "location": "湖北省武汉市",
-    "currentApplicants": 0,
-    "date": "2026-11-30"
-  },
-  {
-    "department": "",
-    "jobTitle": "法制管理四级主办及以下（四）",
-    "recruitCount": 2,
-    "location": "广东省珠海市",
-    "currentApplicants": 1,
-    "date": "2026-11-30"
-  },
-  {
-    "department": "",
-    "jobTitle": "昆明机场海关缉私分局一级警长及以下",
-    "recruitCount": 1,
-    "location": "云南省昆明市",
-    "currentApplicants": 1,
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   }
 ]
