@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "日喀则边境管理支队一级警长及以下（四）",
-    "recruitCount": 5,
-    "location": "西藏自治区日喀则市",
-    "currentApplicants": 0,
-    "date": "2026-12-02"
-  },
-  {
-    "department": "",
-    "jobTitle": "深圳铁路公安处基层所队民警",
+    "jobTitle": "镇江边检站一级警长及以下",
     "recruitCount": 1,
-    "location": "广东省东莞市",
-    "currentApplicants": 0,
-    "date": "2026-12-02"
-  },
-  {
-    "department": "",
-    "jobTitle": "一级行政执法员（五）",
-    "recruitCount": 1,
-    "location": "广东省肇庆市四会市",
-    "currentApplicants": 0,
-    "date": "2026-12-02"
-  },
-  {
-    "department": "",
-    "jobTitle": "蚌埠铁路公安处基层所队民警",
-    "recruitCount": 5,
-    "location": "安徽省蚌埠市",
+    "location": "江苏省镇江市",
     "currentApplicants": 2,
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   {
     "department": "",
-    "jobTitle": "济南铁路公安处基层所队民警",
-    "recruitCount": 3,
-    "location": "山东省",
+    "jobTitle": "科技管理（电子信息化类）二级主办及以下",
+    "recruitCount": 2,
+    "location": "辽宁省",
+    "currentApplicants": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级行政执法员（四）",
+    "recruitCount": 2,
+    "location": "辽宁省抚顺市新宾满族自治县",
+    "currentApplicants": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "department": "",
+    "jobTitle": "武汉铁路公安处基层所队民警",
+    "recruitCount": 2,
+    "location": "湖北省",
     "currentApplicants": 0,
-    "date": "2026-12-02"
+    "date": "2026-12-03"
+  },
+  {
+    "department": "",
+    "jobTitle": "监管部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "江西省吉安市泰和县",
+    "currentApplicants": 1,
+    "date": "2026-12-03"
   }
 ]
