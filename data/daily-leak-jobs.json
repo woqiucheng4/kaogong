@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "镇江边检站一级警长及以下",
+    "jobTitle": "东兴遣返中心执行队一级警长及以下（四）",
     "recruitCount": 1,
-    "location": "江苏省镇江市",
-    "currentApplicants": 2,
-    "date": "2026-12-03"
-  },
-  {
-    "department": "",
-    "jobTitle": "科技管理（电子信息化类）二级主办及以下",
-    "recruitCount": 2,
-    "location": "辽宁省",
-    "currentApplicants": 1,
-    "date": "2026-12-03"
-  },
-  {
-    "department": "",
-    "jobTitle": "一级行政执法员（四）",
-    "recruitCount": 2,
-    "location": "辽宁省抚顺市新宾满族自治县",
-    "currentApplicants": 1,
-    "date": "2026-12-03"
-  },
-  {
-    "department": "",
-    "jobTitle": "武汉铁路公安处基层所队民警",
-    "recruitCount": 2,
-    "location": "湖北省",
+    "location": "广西壮族自治区防城港市东兴市",
     "currentApplicants": 0,
-    "date": "2026-12-03"
+    "date": "2026-12-05"
   },
   {
     "department": "",
-    "jobTitle": "监管部门一级主任科员及以下",
+    "jobTitle": "稽查局一级主任科员及以下（二）",
     "recruitCount": 1,
-    "location": "江西省吉安市泰和县",
+    "location": "海南省海口市",
+    "currentApplicants": 2,
+    "date": "2026-12-05"
+  },
+  {
+    "department": "",
+    "jobTitle": "贵阳铁路公安处基层所队民警",
+    "recruitCount": 4,
+    "location": "贵州省",
+    "currentApplicants": 2,
+    "date": "2026-12-05"
+  },
+  {
+    "department": "",
+    "jobTitle": "包头铁路公安处基层所队民警",
+    "recruitCount": 1,
+    "location": "内蒙古自治区阿拉善盟",
     "currentApplicants": 1,
-    "date": "2026-12-03"
+    "date": "2026-12-05"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级警长及以下（一）",
+    "recruitCount": 1,
+    "location": "江西省南昌市红谷滩区",
+    "currentApplicants": 2,
+    "date": "2026-12-05"
   }
 ]
