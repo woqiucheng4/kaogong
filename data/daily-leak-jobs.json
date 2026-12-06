@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "东兴遣返中心执行队一级警长及以下（四）",
+    "jobTitle": "黑河出入境边防检查站一级警长及以下(三)",
     "recruitCount": 1,
-    "location": "广西壮族自治区防城港市东兴市",
-    "currentApplicants": 0,
-    "date": "2026-12-05"
-  },
-  {
-    "department": "",
-    "jobTitle": "稽查局一级主任科员及以下（二）",
-    "recruitCount": 1,
-    "location": "海南省海口市",
-    "currentApplicants": 2,
-    "date": "2026-12-05"
-  },
-  {
-    "department": "",
-    "jobTitle": "贵阳铁路公安处基层所队民警",
-    "recruitCount": 4,
-    "location": "贵州省",
-    "currentApplicants": 2,
-    "date": "2026-12-05"
-  },
-  {
-    "department": "",
-    "jobTitle": "包头铁路公安处基层所队民警",
-    "recruitCount": 1,
-    "location": "内蒙古自治区阿拉善盟",
+    "location": "黑龙江省黑河市",
     "currentApplicants": 1,
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   {
     "department": "",
-    "jobTitle": "一级警长及以下（一）",
+    "jobTitle": "一级行政执法员（三）",
+    "recruitCount": 4,
+    "location": "辽宁省辽阳市辽阳县",
+    "currentApplicants": 0,
+    "date": "2026-12-06"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级行政执法员（十二）",
     "recruitCount": 1,
-    "location": "江西省南昌市红谷滩区",
+    "location": "广东省广州市番禺区",
     "currentApplicants": 2,
-    "date": "2026-12-05"
+    "date": "2026-12-06"
+  },
+  {
+    "department": "",
+    "jobTitle": "动植物检疫一级行政执法员",
+    "recruitCount": 1,
+    "location": "辽宁省抚顺市",
+    "currentApplicants": 1,
+    "date": "2026-12-06"
+  },
+  {
+    "department": "",
+    "jobTitle": "新闻宣传四级主办及以下",
+    "recruitCount": 2,
+    "location": "广东省",
+    "currentApplicants": 2,
+    "date": "2026-12-06"
   }
 ]
