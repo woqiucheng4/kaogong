@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "黑河出入境边防检查站一级警长及以下(三)",
-    "recruitCount": 1,
-    "location": "黑龙江省黑河市",
-    "currentApplicants": 1,
-    "date": "2026-12-06"
-  },
-  {
-    "department": "",
-    "jobTitle": "一级行政执法员（三）",
+    "jobTitle": "林芝边境管理支队一级警长及以下（六）",
     "recruitCount": 4,
-    "location": "辽宁省辽阳市辽阳县",
+    "location": "西藏自治区林芝市",
     "currentApplicants": 0,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
     "department": "",
-    "jobTitle": "一级行政执法员（十二）",
-    "recruitCount": 1,
-    "location": "广东省广州市番禺区",
-    "currentApplicants": 2,
-    "date": "2026-12-06"
-  },
-  {
-    "department": "",
-    "jobTitle": "动植物检疫一级行政执法员",
-    "recruitCount": 1,
-    "location": "辽宁省抚顺市",
-    "currentApplicants": 1,
-    "date": "2026-12-06"
-  },
-  {
-    "department": "",
-    "jobTitle": "新闻宣传四级主办及以下",
+    "jobTitle": "派出所一级警长及以下一",
     "recruitCount": 2,
-    "location": "广东省",
+    "location": "安徽省芜湖市",
     "currentApplicants": 2,
-    "date": "2026-12-06"
+    "date": "2026-12-07"
+  },
+  {
+    "department": "",
+    "jobTitle": "综合部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "河南省濮阳市",
+    "currentApplicants": 0,
+    "date": "2026-12-07"
+  },
+  {
+    "department": "",
+    "jobTitle": "监管部门一级主任科员及以下",
+    "recruitCount": 2,
+    "location": "浙江省金华市",
+    "currentApplicants": 1,
+    "date": "2026-12-07"
+  },
+  {
+    "department": "",
+    "jobTitle": "检验检疫四级主办及以下（三）",
+    "recruitCount": 8,
+    "location": "广东省珠海市",
+    "currentApplicants": 2,
+    "date": "2026-12-07"
   }
 ]
