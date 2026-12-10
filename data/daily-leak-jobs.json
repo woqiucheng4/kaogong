@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "一级主办及以下（一）",
+    "jobTitle": "武汉铁路公安处基层所队民警",
+    "recruitCount": 4,
+    "location": "河南省",
+    "currentApplicants": 0,
+    "date": "2026-12-10"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级主办及以下（八）",
     "recruitCount": 2,
-    "location": "四川省攀枝花市东区",
-    "currentApplicants": 0,
-    "date": "2026-12-09"
-  },
-  {
-    "department": "",
-    "jobTitle": "综合业务部门一级主任科员及以下",
-    "recruitCount": 1,
-    "location": "河北省衡水市",
+    "location": "四川省成都市青羊区",
     "currentApplicants": 2,
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   {
     "department": "",
-    "jobTitle": "重庆铁路公安处基层所队民警",
+    "jobTitle": "兰州铁路公安处基层所队民警",
     "recruitCount": 1,
-    "location": "重庆市",
+    "location": "甘肃省定西市",
+    "currentApplicants": 0,
+    "date": "2026-12-10"
+  },
+  {
+    "department": "",
+    "jobTitle": "兰州铁路公安处基层所队民警",
+    "recruitCount": 1,
+    "location": "甘肃省白银市",
     "currentApplicants": 1,
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   {
     "department": "",
-    "jobTitle": "法规部门一级主任科员及以下",
+    "jobTitle": "综合部门一级主任科员及以下",
     "recruitCount": 1,
-    "location": "贵州省黔东南苗族侗族自治州",
+    "location": "广西壮族自治区崇左市",
     "currentApplicants": 0,
-    "date": "2026-12-09"
-  },
-  {
-    "department": "",
-    "jobTitle": "奎屯铁路公安处基层所队民警",
-    "recruitCount": 1,
-    "location": "新疆维吾尔自治区塔城地区",
-    "currentApplicants": 0,
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   }
 ]
