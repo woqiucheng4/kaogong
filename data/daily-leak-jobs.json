@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "张家口调查队综合科室一级科员（2）",
-    "recruitCount": 1,
-    "location": "河北省张家口市桥东区",
-    "currentApplicants": 2,
-    "date": "2026-12-11"
-  },
-  {
-    "department": "",
-    "jobTitle": "白云边检站警务技术一级主管及以下（二）",
-    "recruitCount": 1,
+    "jobTitle": "税收征管一级行政执法员（二）",
+    "recruitCount": 2,
     "location": "广东省广州市",
-    "currentApplicants": 1,
-    "date": "2026-12-11"
+    "currentApplicants": 2,
+    "date": "2026-12-12"
   },
   {
     "department": "",
-    "jobTitle": "辖区财金类监管岗位一级主任科员及以下",
+    "jobTitle": "高崎出入境边防检查站一级警长及以下（二）",
     "recruitCount": 1,
-    "location": "江苏省南京市",
-    "currentApplicants": 1,
-    "date": "2026-12-11"
-  },
-  {
-    "department": "",
-    "jobTitle": "边检站一级警长及以下（十八）",
-    "recruitCount": 6,
-    "location": "广东省珠海市",
-    "currentApplicants": 1,
-    "date": "2026-12-11"
-  },
-  {
-    "department": "",
-    "jobTitle": "通化边境管理支队一级警长及以下（九）",
-    "recruitCount": 1,
-    "location": "吉林省通化市集安市",
+    "location": "福建省厦门市",
     "currentApplicants": 0,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
+  },
+  {
+    "department": "",
+    "jobTitle": "韶关海关缉私分局一级警长及以下",
+    "recruitCount": 1,
+    "location": "广东省韶关市",
+    "currentApplicants": 2,
+    "date": "2026-12-12"
+  },
+  {
+    "department": "",
+    "jobTitle": "财会部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "安徽省安庆市宜秀区",
+    "currentApplicants": 1,
+    "date": "2026-12-12"
+  },
+  {
+    "department": "",
+    "jobTitle": "监管部门一级主任科员及以下",
+    "recruitCount": 3,
+    "location": "河北省衡水市",
+    "currentApplicants": 0,
+    "date": "2026-12-12"
   }
 ]
