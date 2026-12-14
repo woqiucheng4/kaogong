@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "黑河出入境边防检查站一级警长及以下(二)",
-    "recruitCount": 1,
-    "location": "黑龙江省黑河市",
-    "currentApplicants": 0,
-    "date": "2026-12-13"
-  },
-  {
-    "department": "",
-    "jobTitle": "法规部门一级主任科员及以下",
-    "recruitCount": 1,
-    "location": "黑龙江省绥化市肇东市",
-    "currentApplicants": 0,
-    "date": "2026-12-13"
-  },
-  {
-    "department": "",
-    "jobTitle": "石家庄铁路公安处基层所队民警",
-    "recruitCount": 4,
-    "location": "河北省",
-    "currentApplicants": 1,
-    "date": "2026-12-13"
-  },
-  {
-    "department": "",
-    "jobTitle": "一级行政执法员（十三）",
-    "recruitCount": 1,
-    "location": "广东省广州市番禺区",
-    "currentApplicants": 1,
-    "date": "2026-12-13"
-  },
-  {
-    "department": "",
-    "jobTitle": "综合业务部门一级主任科员及以下",
-    "recruitCount": 2,
-    "location": "浙江省宁波市",
+    "jobTitle": "边检站一级警长及以下（三）",
+    "recruitCount": 3,
+    "location": "广东省珠海市",
     "currentApplicants": 2,
-    "date": "2026-12-13"
+    "date": "2026-12-14"
+  },
+  {
+    "department": "",
+    "jobTitle": "执行队一级警长及以下（五）",
+    "recruitCount": 1,
+    "location": "吉林省长春市",
+    "currentApplicants": 1,
+    "date": "2026-12-14"
+  },
+  {
+    "department": "",
+    "jobTitle": "宝坻调查队业务科室一级科员",
+    "recruitCount": 1,
+    "location": "天津市宝坻区",
+    "currentApplicants": 0,
+    "date": "2026-12-14"
+  },
+  {
+    "department": "",
+    "jobTitle": "执行队一级警长及以下（四）",
+    "recruitCount": 2,
+    "location": "吉林省长春市",
+    "currentApplicants": 1,
+    "date": "2026-12-14"
+  },
+  {
+    "department": "",
+    "jobTitle": "阿勒泰边境管理支队一级警长及以下（九）",
+    "recruitCount": 4,
+    "location": "新疆维吾尔自治区阿勒泰地区",
+    "currentApplicants": 2,
+    "date": "2026-12-14"
   }
 ]
