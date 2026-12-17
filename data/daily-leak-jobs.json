@@ -1,41 +1,41 @@
 [
   {
     "department": "",
-    "jobTitle": "郑州铁路公安处基层所队民警",
+    "jobTitle": "伊春边境管理支队一级警长及以下",
     "recruitCount": 1,
-    "location": "河南省",
+    "location": "黑龙江省伊春市",
+    "currentApplicants": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "department": "",
+    "jobTitle": "科技部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "河南省漯河市舞阳县",
     "currentApplicants": 2,
     "date": "2026-12-17"
   },
   {
     "department": "",
-    "jobTitle": "一级主任科员及以下（一）",
-    "recruitCount": 4,
-    "location": "江苏省南京市",
+    "jobTitle": "综合业务一级行政执法员",
+    "recruitCount": 1,
+    "location": "吉林省延边朝鲜族自治州安图县",
+    "currentApplicants": 2,
+    "date": "2026-12-17"
+  },
+  {
+    "department": "",
+    "jobTitle": "包头铁路公安处基层所队民警",
+    "recruitCount": 1,
+    "location": "内蒙古自治区阿拉善盟",
     "currentApplicants": 1,
     "date": "2026-12-17"
   },
   {
     "department": "",
-    "jobTitle": "都拉塔出入境边防检查站一级警长及以下（二）",
-    "recruitCount": 4,
-    "location": "新疆维吾尔自治区伊犁哈萨克自治州察布查尔锡伯自治县",
-    "currentApplicants": 1,
-    "date": "2026-12-17"
-  },
-  {
-    "department": "",
-    "jobTitle": "勐康出入境边防检查站一级警长及以下（六）",
+    "jobTitle": "柳州铁路公安处基层所队民警",
     "recruitCount": 2,
-    "location": "云南省普洱市",
-    "currentApplicants": 1,
-    "date": "2026-12-17"
-  },
-  {
-    "department": "",
-    "jobTitle": "勐康出入境边防检查站一级警长及以下（四）",
-    "recruitCount": 2,
-    "location": "云南省普洱市",
+    "location": "广西壮族自治区",
     "currentApplicants": 0,
     "date": "2026-12-17"
   }
