@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "伊春边境管理支队一级警长及以下",
-    "recruitCount": 1,
-    "location": "黑龙江省伊春市",
-    "currentApplicants": 1,
-    "date": "2026-12-17"
-  },
-  {
-    "department": "",
-    "jobTitle": "科技部门一级主任科员及以下",
-    "recruitCount": 1,
-    "location": "河南省漯河市舞阳县",
-    "currentApplicants": 2,
-    "date": "2026-12-17"
-  },
-  {
-    "department": "",
-    "jobTitle": "综合业务一级行政执法员",
-    "recruitCount": 1,
-    "location": "吉林省延边朝鲜族自治州安图县",
-    "currentApplicants": 2,
-    "date": "2026-12-17"
-  },
-  {
-    "department": "",
-    "jobTitle": "包头铁路公安处基层所队民警",
-    "recruitCount": 1,
-    "location": "内蒙古自治区阿拉善盟",
-    "currentApplicants": 1,
-    "date": "2026-12-17"
-  },
-  {
-    "department": "",
-    "jobTitle": "柳州铁路公安处基层所队民警",
-    "recruitCount": 2,
-    "location": "广西壮族自治区",
+    "jobTitle": "天津铁路公安处基层所队民警",
+    "recruitCount": 7,
+    "location": "天津市",
     "currentApplicants": 0,
-    "date": "2026-12-17"
+    "date": "2026-12-18"
+  },
+  {
+    "department": "",
+    "jobTitle": "法律管理四级主办及以下（一）",
+    "recruitCount": 1,
+    "location": "广东省",
+    "currentApplicants": 0,
+    "date": "2026-12-18"
+  },
+  {
+    "department": "",
+    "jobTitle": "监管（统计分析应用类）一级行政执法员（二）",
+    "recruitCount": 1,
+    "location": "广东省广州市",
+    "currentApplicants": 0,
+    "date": "2026-12-18"
+  },
+  {
+    "department": "",
+    "jobTitle": "海关财务管理四级主办及以下",
+    "recruitCount": 1,
+    "location": "福建省莆田市",
+    "currentApplicants": 0,
+    "date": "2026-12-18"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级主办及以下（一）",
+    "recruitCount": 2,
+    "location": "四川省成都市武侯区",
+    "currentApplicants": 1,
+    "date": "2026-12-18"
   }
 ]
