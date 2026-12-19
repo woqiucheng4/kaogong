@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "天津铁路公安处基层所队民警",
-    "recruitCount": 7,
-    "location": "天津市",
-    "currentApplicants": 0,
-    "date": "2026-12-18"
-  },
-  {
-    "department": "",
-    "jobTitle": "法律管理四级主办及以下（一）",
-    "recruitCount": 1,
-    "location": "广东省",
-    "currentApplicants": 0,
-    "date": "2026-12-18"
-  },
-  {
-    "department": "",
-    "jobTitle": "监管（统计分析应用类）一级行政执法员（二）",
-    "recruitCount": 1,
-    "location": "广东省广州市",
-    "currentApplicants": 0,
-    "date": "2026-12-18"
-  },
-  {
-    "department": "",
-    "jobTitle": "海关财务管理四级主办及以下",
-    "recruitCount": 1,
-    "location": "福建省莆田市",
-    "currentApplicants": 0,
-    "date": "2026-12-18"
-  },
-  {
-    "department": "",
-    "jobTitle": "一级主办及以下（一）",
-    "recruitCount": 2,
-    "location": "四川省成都市武侯区",
+    "jobTitle": "临沧边境管理支队一级警长及以下（一）",
+    "recruitCount": 3,
+    "location": "云南省临沧市",
     "currentApplicants": 1,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
+  },
+  {
+    "department": "",
+    "jobTitle": "监管部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "黑龙江省齐齐哈尔市富裕县",
+    "currentApplicants": 2,
+    "date": "2026-12-19"
+  },
+  {
+    "department": "",
+    "jobTitle": "动物检疫四级主办及以下（一）",
+    "recruitCount": 1,
+    "location": "广东省江门市",
+    "currentApplicants": 2,
+    "date": "2026-12-19"
+  },
+  {
+    "department": "",
+    "jobTitle": "动物检疫四级主办及以下",
+    "recruitCount": 1,
+    "location": "山东省青岛市",
+    "currentApplicants": 1,
+    "date": "2026-12-19"
+  },
+  {
+    "department": "",
+    "jobTitle": "综合业务部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "辽宁省鞍山市",
+    "currentApplicants": 0,
+    "date": "2026-12-19"
   }
 ]
