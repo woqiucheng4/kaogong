@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "临沧边境管理支队一级警长及以下（一）",
-    "recruitCount": 3,
-    "location": "云南省临沧市",
-    "currentApplicants": 1,
-    "date": "2026-12-19"
-  },
-  {
-    "department": "",
     "jobTitle": "监管部门一级主任科员及以下",
     "recruitCount": 1,
-    "location": "黑龙江省齐齐哈尔市富裕县",
-    "currentApplicants": 2,
-    "date": "2026-12-19"
+    "location": "河北省承德市平泉市",
+    "currentApplicants": 1,
+    "date": "2026-12-20"
   },
   {
     "department": "",
-    "jobTitle": "动物检疫四级主办及以下（一）",
+    "jobTitle": "襄阳调查队业务科室四级主任科员",
     "recruitCount": 1,
-    "location": "广东省江门市",
-    "currentApplicants": 2,
-    "date": "2026-12-19"
+    "location": "湖北省襄阳市",
+    "currentApplicants": 0,
+    "date": "2026-12-20"
   },
   {
     "department": "",
-    "jobTitle": "动物检疫四级主办及以下",
+    "jobTitle": "一级行政执法员（三）",
+    "recruitCount": 1,
+    "location": "海南省",
+    "currentApplicants": 2,
+    "date": "2026-12-20"
+  },
+  {
+    "department": "",
+    "jobTitle": "流亭机场海关缉私分局一级警长及以下",
     "recruitCount": 1,
     "location": "山东省青岛市",
-    "currentApplicants": 1,
-    "date": "2026-12-19"
+    "currentApplicants": 0,
+    "date": "2026-12-20"
   },
   {
     "department": "",
-    "jobTitle": "综合业务部门一级主任科员及以下",
-    "recruitCount": 1,
-    "location": "辽宁省鞍山市",
-    "currentApplicants": 0,
-    "date": "2026-12-19"
+    "jobTitle": "锦州铁路公安处基层所队民警",
+    "recruitCount": 2,
+    "location": "辽宁省锦州市",
+    "currentApplicants": 1,
+    "date": "2026-12-20"
   }
 ]
