@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "安康铁路公安处基层所队民警",
-    "recruitCount": 2,
-    "location": "陕西省",
-    "currentApplicants": 1,
+    "jobTitle": "防灾减灾科一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "新疆维吾尔自治区喀什地区英吉沙县",
+    "currentApplicants": 0,
     "date": "2026-12-22"
   },
   {
     "department": "",
-    "jobTitle": "辖区法律类监管岗位一级主任科员及以下",
-    "recruitCount": 2,
-    "location": "青海省西宁市",
+    "jobTitle": "林芝边境管理支队一级警长及以下（一）",
+    "recruitCount": 5,
+    "location": "西藏自治区林芝市",
     "currentApplicants": 2,
     "date": "2026-12-22"
   },
   {
     "department": "",
-    "jobTitle": "和田边境管理支队一级警长及以下（七）",
-    "recruitCount": 4,
-    "location": "新疆维吾尔自治区和田地区",
-    "currentApplicants": 1,
+    "jobTitle": "日喀则边境管理支队一级警长及以下（五）",
+    "recruitCount": 5,
+    "location": "西藏自治区日喀则市",
+    "currentApplicants": 0,
     "date": "2026-12-22"
   },
   {
     "department": "",
-    "jobTitle": "安全监督岗一级主任科员及以下",
-    "recruitCount": 2,
-    "location": "四川省成都市",
-    "currentApplicants": 1,
-    "date": "2026-12-22"
-  },
-  {
-    "department": "",
-    "jobTitle": "伊尔克什坦出入境边防检查站一级警长及以下（六）",
-    "recruitCount": 4,
-    "location": "新疆维吾尔自治区克孜勒苏柯尔克孜自治州乌恰县",
+    "jobTitle": "林芝边境管理支队一级警长及以下（十四）",
+    "recruitCount": 1,
+    "location": "西藏自治区林芝市",
     "currentApplicants": 2,
+    "date": "2026-12-22"
+  },
+  {
+    "department": "",
+    "jobTitle": "塔克什肯出入境边防检查站一级警长及以下（二）",
+    "recruitCount": 1,
+    "location": "新疆维吾尔自治区阿勒泰地区阿勒泰市",
+    "currentApplicants": 0,
     "date": "2026-12-22"
   }
 ]
