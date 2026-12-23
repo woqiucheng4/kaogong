@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "防灾减灾科一级主任科员及以下",
+    "jobTitle": "综合业务部门一级主任科员及以下",
     "recruitCount": 1,
-    "location": "新疆维吾尔自治区喀什地区英吉沙县",
-    "currentApplicants": 0,
-    "date": "2026-12-22"
-  },
-  {
-    "department": "",
-    "jobTitle": "林芝边境管理支队一级警长及以下（一）",
-    "recruitCount": 5,
-    "location": "西藏自治区林芝市",
+    "location": "安徽省六安市金寨县",
     "currentApplicants": 2,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "department": "",
-    "jobTitle": "日喀则边境管理支队一级警长及以下（五）",
-    "recruitCount": 5,
-    "location": "西藏自治区日喀则市",
-    "currentApplicants": 0,
-    "date": "2026-12-22"
-  },
-  {
-    "department": "",
-    "jobTitle": "林芝边境管理支队一级警长及以下（十四）",
+    "jobTitle": "监管部门一级主任科员及以下",
     "recruitCount": 1,
-    "location": "西藏自治区林芝市",
+    "location": "山东省菏泽市曹县",
+    "currentApplicants": 0,
+    "date": "2026-12-23"
+  },
+  {
+    "department": "",
+    "jobTitle": "鄂州边检站一级警长及以下（二）",
+    "recruitCount": 2,
+    "location": "湖北省",
+    "currentApplicants": 0,
+    "date": "2026-12-23"
+  },
+  {
+    "department": "",
+    "jobTitle": "霍尔果斯出入境边防检查站一级警长及以下（三）",
+    "recruitCount": 2,
+    "location": "新疆维吾尔自治区伊犁哈萨克自治州霍尔果斯市",
+    "currentApplicants": 0,
+    "date": "2026-12-23"
+  },
+  {
+    "department": "",
+    "jobTitle": "纪检组一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "重庆市",
     "currentApplicants": 2,
-    "date": "2026-12-22"
-  },
-  {
-    "department": "",
-    "jobTitle": "塔克什肯出入境边防检查站一级警长及以下（二）",
-    "recruitCount": 1,
-    "location": "新疆维吾尔自治区阿勒泰地区阿勒泰市",
-    "currentApplicants": 0,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   }
 ]
