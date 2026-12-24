@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "综合业务部门一级主任科员及以下",
+    "jobTitle": "动植物检疫处动物检疫四级主管及以下",
     "recruitCount": 1,
-    "location": "安徽省六安市金寨县",
+    "location": "吉林省长春市",
+    "currentApplicants": 1,
+    "date": "2026-12-24"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级行政执法员（一）",
+    "recruitCount": 1,
+    "location": "海南省",
     "currentApplicants": 2,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   {
     "department": "",
-    "jobTitle": "监管部门一级主任科员及以下",
+    "jobTitle": "一级行政执法员（六）",
     "recruitCount": 1,
-    "location": "山东省菏泽市曹县",
+    "location": "广东省佛山市三水区",
     "currentApplicants": 0,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   {
     "department": "",
-    "jobTitle": "鄂州边检站一级警长及以下（二）",
-    "recruitCount": 2,
-    "location": "湖北省",
-    "currentApplicants": 0,
-    "date": "2026-12-23"
-  },
-  {
-    "department": "",
-    "jobTitle": "霍尔果斯出入境边防检查站一级警长及以下（三）",
-    "recruitCount": 2,
-    "location": "新疆维吾尔自治区伊犁哈萨克自治州霍尔果斯市",
-    "currentApplicants": 0,
-    "date": "2026-12-23"
-  },
-  {
-    "department": "",
-    "jobTitle": "纪检组一级主任科员及以下",
+    "jobTitle": "法律管理四级主办及以下（一）",
     "recruitCount": 1,
-    "location": "重庆市",
+    "location": "广东省",
     "currentApplicants": 2,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
+  },
+  {
+    "department": "",
+    "jobTitle": "货物查验四级主办及以下（四）",
+    "recruitCount": 2,
+    "location": "广东省珠海市",
+    "currentApplicants": 2,
+    "date": "2026-12-24"
   }
 ]
