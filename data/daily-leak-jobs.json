@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "林芝边境管理支队一级警长及以下（十二）",
+    "jobTitle": "科技部门一级主任科员及以下",
     "recruitCount": 1,
-    "location": "西藏自治区林芝市",
-    "currentApplicants": 1,
-    "date": "2026-12-29"
-  },
-  {
-    "department": "",
-    "jobTitle": "财务处（资产审计处）一级主任科员及以下",
-    "recruitCount": 1,
-    "location": "海南省海口市美兰区",
-    "currentApplicants": 1,
-    "date": "2026-12-29"
-  },
-  {
-    "department": "",
-    "jobTitle": "税收征管一级行政执法员（二）",
-    "recruitCount": 2,
-    "location": "广东省广州市",
-    "currentApplicants": 1,
-    "date": "2026-12-29"
-  },
-  {
-    "department": "",
-    "jobTitle": "牡丹江海关缉私分局一级警长及以下",
-    "recruitCount": 1,
-    "location": "黑龙江省牡丹江市",
+    "location": "新疆维吾尔自治区昌吉回族自治州昌吉市",
     "currentApplicants": 2,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "department": "",
-    "jobTitle": "兰州铁路公安处基层所队民警",
+    "jobTitle": "长春出入境边防检查站一级警长及以下（一）",
     "recruitCount": 1,
-    "location": "甘肃省天水市",
-    "currentApplicants": 2,
-    "date": "2026-12-29"
+    "location": "吉林省长春市",
+    "currentApplicants": 1,
+    "date": "2026-12-30"
+  },
+  {
+    "department": "",
+    "jobTitle": "大连周水子出入境边防检查站一级警长及以下（二）",
+    "recruitCount": 1,
+    "location": "辽宁省大连市",
+    "currentApplicants": 0,
+    "date": "2026-12-30"
+  },
+  {
+    "department": "",
+    "jobTitle": "大连周水子出入境边防检查站一级警长及以下（一）",
+    "recruitCount": 1,
+    "location": "辽宁省大连市",
+    "currentApplicants": 1,
+    "date": "2026-12-30"
+  },
+  {
+    "department": "",
+    "jobTitle": "鲅鱼圈出入境边防检查站一级警长及以下（一）",
+    "recruitCount": 1,
+    "location": "辽宁省营口市",
+    "currentApplicants": 1,
+    "date": "2026-12-30"
   }
 ]
