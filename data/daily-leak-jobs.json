@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "一级科员",
+    "jobTitle": "番禺海关缉私分局一级警长及以下",
     "recruitCount": 1,
-    "location": "内蒙古自治区阿拉善盟阿拉善左旗",
+    "location": "广东省",
     "currentApplicants": 0,
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "department": "",
-    "jobTitle": "黄埔边检站一级警长及以下（一）",
+    "jobTitle": "辖区财金类监管岗位一级主任科员及以下",
     "recruitCount": 1,
-    "location": "广东省广州市",
+    "location": "河北省石家庄市",
+    "currentApplicants": 0,
+    "date": "2027-01-01"
+  },
+  {
+    "department": "",
+    "jobTitle": "科技管理（电子信息化类）二级主办及以下",
+    "recruitCount": 1,
+    "location": "辽宁省",
     "currentApplicants": 2,
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "department": "",
-    "jobTitle": "宁波边检站一级警长及以下（三）",
+    "jobTitle": "一级行政执法员（九）",
     "recruitCount": 1,
-    "location": "浙江省宁波市鄞州区",
-    "currentApplicants": 1,
-    "date": "2026-12-31"
+    "location": "山东省烟台市",
+    "currentApplicants": 2,
+    "date": "2027-01-01"
   },
   {
     "department": "",
-    "jobTitle": "双鸭山边境管理支队一级警长及以下（一）",
-    "recruitCount": 2,
-    "location": "黑龙江省双鸭山市",
-    "currentApplicants": 1,
-    "date": "2026-12-31"
-  },
-  {
-    "department": "",
-    "jobTitle": "牡丹江出入境边防检查站一级警长及以下（一）",
+    "jobTitle": "法制管理四级主办及以下",
     "recruitCount": 1,
-    "location": "黑龙江省牡丹江市",
-    "currentApplicants": 1,
-    "date": "2026-12-31"
+    "location": "河北省唐山市",
+    "currentApplicants": 2,
+    "date": "2027-01-01"
   }
 ]
