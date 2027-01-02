@@ -1,42 +1,42 @@
 [
   {
     "department": "",
-    "jobTitle": "番禺海关缉私分局一级警长及以下",
+    "jobTitle": "北海海关缉私分局一级警长及以下",
     "recruitCount": 1,
-    "location": "广东省",
+    "location": "广西壮族自治区北海市",
+    "currentApplicants": 1,
+    "date": "2027-01-02"
+  },
+  {
+    "department": "",
+    "jobTitle": "阿里边境管理支队一级警长及以下（十二）",
+    "recruitCount": 1,
+    "location": "西藏自治区阿里地区",
+    "currentApplicants": 2,
+    "date": "2027-01-02"
+  },
+  {
+    "department": "",
+    "jobTitle": "综合业务部门一级主任科员及以下",
+    "recruitCount": 1,
+    "location": "四川省凉山彝族自治州西昌市",
+    "currentApplicants": 2,
+    "date": "2027-01-02"
+  },
+  {
+    "department": "",
+    "jobTitle": "一级行政执法员（五）",
+    "recruitCount": 1,
+    "location": "广东省广州市黄埔区",
     "currentApplicants": 0,
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "department": "",
-    "jobTitle": "辖区财金类监管岗位一级主任科员及以下",
+    "jobTitle": "植物检疫监管四级主办及以下",
     "recruitCount": 1,
-    "location": "河北省石家庄市",
-    "currentApplicants": 0,
-    "date": "2027-01-01"
-  },
-  {
-    "department": "",
-    "jobTitle": "科技管理（电子信息化类）二级主办及以下",
-    "recruitCount": 1,
-    "location": "辽宁省",
+    "location": "福建省福州市平潭县",
     "currentApplicants": 2,
-    "date": "2027-01-01"
-  },
-  {
-    "department": "",
-    "jobTitle": "一级行政执法员（九）",
-    "recruitCount": 1,
-    "location": "山东省烟台市",
-    "currentApplicants": 2,
-    "date": "2027-01-01"
-  },
-  {
-    "department": "",
-    "jobTitle": "法制管理四级主办及以下",
-    "recruitCount": 1,
-    "location": "河北省唐山市",
-    "currentApplicants": 2,
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   }
 ]
